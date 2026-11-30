@@ -103,7 +103,7 @@
 <text x="74.0" y="774.7" font-size="10.5" fill="#7a5b00" text-anchor="start">③ 编号约定：1 为买家到边界的首个请求，1.1 为其内部调用，1.1.n 为 Service 对 Repository</text>
 <text x="74.0" y="795.7" font-size="10.5" fill="#7a5b00" text-anchor="start">　 的调用；«return» 为返回、不参与正向编号。各消息的完整参数与返回见 06 §3 逐条对照表。</text>
 <text x="74.0" y="816.7" font-size="10.5" fill="#7a5b00" text-anchor="start">④ 1.1.6 与 1.1.7 受 1.1.5 的 [count = 0] 约束：count &gt; 0 时回滚并返回 ALREADY_RESERVED；</text>
-<text x="74.0" y="837.7" font-size="10.5" fill="#7a5b00" text-anchor="start">　 1.1.7 参数为 (listingId, 已预留)，与 1.1.6 在同一事务内提交。</text>
+<text x="74.0" y="837.7" font-size="10.5" fill="#7a5b00" text-anchor="start">　 1.1.7 参数为 (listingId, 已预留)，与 1.1.6 同事务；冲突/暂时故障分类见 06 §5.1。</text>
 <text x="74.0" y="858.7" font-size="10.5" fill="#7a5b00" text-anchor="start">⑤ 三条 Repository 均为持久化端口，不含业务判断；状态与事务由 svc 统一维护。</text>
 <text x="1440.0" y="987.5" font-size="10.0" fill="#9a9a9a" text-anchor="end">B 廖浩廷 · 2026-11-24 · 设计推演，未实现、未实测</text>
 </svg>

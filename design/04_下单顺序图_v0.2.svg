@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1640" viewBox="0 0 1500 1640" font-family="'Microsoft YaHei','微软雅黑',sans-serif">
-<rect x="0" y="0" width="1500" height="1640" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1680" viewBox="0 0 1500 1680" font-family="'Microsoft YaHei','微软雅黑',sans-serif">
+<rect x="0" y="0" width="1500" height="1680" fill="#ffffff"/>
 <text x="60.0" y="40.7" font-size="19.0" fill="#1f2d3d" text-anchor="start" font-weight="500">图 04　UC-04 买家下单预留 · 顺序图 v0.2</text>
 <text x="60.0" y="64.1" font-size="11.5" fill="#767676" text-anchor="start">依据：design/01_统一类与操作约定_v0.3、design/03_关键操作与类职责说明_v0.3　|　设计推演，未实现、未执行 SQL、未实测</text>
 <line x1="60.0" y1="76.0" x2="1440.0" y2="76.0" stroke="#d0d0d0" stroke-width="0.9"/>
@@ -21,12 +21,12 @@
 <rect x="1266.0" y="92.0" width="228.0" height="62.0" rx="4" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.1"/>
 <text x="1380.0" y="117.1" font-size="11.5" fill="#333333" text-anchor="middle" font-weight="500">orders : ReservationOrderRepository</text>
 <text x="1380.0" y="137.5" font-size="9.8" fill="#767676" text-anchor="middle">«repository» 持久化端口</text>
-<line x1="120.0" y1="154.0" x2="120.0" y2="1600.0" stroke="#8c8c8c" stroke-width="0.9" stroke-dasharray="5 4"/>
-<line x1="380.0" y1="154.0" x2="380.0" y2="1600.0" stroke="#8c8c8c" stroke-width="0.9" stroke-dasharray="5 4"/>
-<line x1="650.0" y1="154.0" x2="650.0" y2="1600.0" stroke="#8c8c8c" stroke-width="0.9" stroke-dasharray="5 4"/>
-<line x1="910.0" y1="154.0" x2="910.0" y2="1600.0" stroke="#8c8c8c" stroke-width="0.9" stroke-dasharray="5 4"/>
-<line x1="1140.0" y1="154.0" x2="1140.0" y2="1600.0" stroke="#8c8c8c" stroke-width="0.9" stroke-dasharray="5 4"/>
-<line x1="1380.0" y1="154.0" x2="1380.0" y2="1600.0" stroke="#8c8c8c" stroke-width="0.9" stroke-dasharray="5 4"/>
+<line x1="120.0" y1="154.0" x2="120.0" y2="1640.0" stroke="#8c8c8c" stroke-width="0.9" stroke-dasharray="5 4"/>
+<line x1="380.0" y1="154.0" x2="380.0" y2="1640.0" stroke="#8c8c8c" stroke-width="0.9" stroke-dasharray="5 4"/>
+<line x1="650.0" y1="154.0" x2="650.0" y2="1640.0" stroke="#8c8c8c" stroke-width="0.9" stroke-dasharray="5 4"/>
+<line x1="910.0" y1="154.0" x2="910.0" y2="1640.0" stroke="#8c8c8c" stroke-width="0.9" stroke-dasharray="5 4"/>
+<line x1="1140.0" y1="154.0" x2="1140.0" y2="1640.0" stroke="#8c8c8c" stroke-width="0.9" stroke-dasharray="5 4"/>
+<line x1="1380.0" y1="154.0" x2="1380.0" y2="1640.0" stroke="#8c8c8c" stroke-width="0.9" stroke-dasharray="5 4"/>
 <rect x="60.0" y="172.0" width="760.0" height="58.0" rx="4" fill="#fff2cc" stroke="#d6b656" stroke-width="1.0"/>
 <text x="74.0" y="194.7" font-size="10.5" fill="#7a5b00" text-anchor="start">前置条件（非消息编号）：服务端已通过 issueRequestToken(buyerId) 签发 36 位 UUID，</text>
 <text x="74.0" y="213.7" font-size="10.5" fill="#7a5b00" text-anchor="start">客户端在本次下单动作发起前持有 requestToken；新动作新 token，同一动作网络重试复用原 token。</text>
@@ -50,15 +50,16 @@
 <polyline points="662.3,403.3 655.0,400.0" fill="none" stroke="#8c8c8c" stroke-width="1.0" stroke-linecap="round"/>
 <rect x="719.8" y="382.0" width="120.5" height="14.0" rx="0" fill="#ffffff"/>
 <text x="722.8" y="392.7" font-size="10.5" fill="#5a5a5a" text-anchor="start">«return» account | null</text>
-<rect x="375.0" y="252.0" width="10.0" height="1342.0" rx="0" fill="#ffffff" stroke="#333333" stroke-width="1.0"/>
-<rect x="645.0" y="300.0" width="10.0" height="1214.0" rx="0" fill="#ffffff" stroke="#333333" stroke-width="1.0"/>
+<rect x="375.0" y="252.0" width="10.0" height="1360.0" rx="0" fill="#ffffff" stroke="#333333" stroke-width="1.0"/>
+<rect x="645.0" y="300.0" width="10.0" height="1268.0" rx="0" fill="#ffffff" stroke="#333333" stroke-width="1.0"/>
 <rect x="905.0" y="368.0" width="10.0" height="38.0" rx="0" fill="#ffffff" stroke="#333333" stroke-width="1.0"/>
 <rect x="1375.0" y="496.0" width="10.0" height="38.0" rx="0" fill="#ffffff" stroke="#333333" stroke-width="1.0"/>
-<text x="392.0" y="415.3" font-size="9.2" fill="#8a6d00" text-anchor="start">[守卫] 仅当 account ≠ null 且</text>
-<text x="392.0" y="430.3" font-size="9.2" fill="#8a6d00" text-anchor="start">requestToken 为合法 36 位 UUID，</text>
-<text x="392.0" y="445.3" font-size="9.2" fill="#8a6d00" text-anchor="start">才继续 1.1.2；否则 svc 直接返回</text>
-<text x="392.0" y="460.3" font-size="9.2" fill="#8a6d00" text-anchor="start">INVALID_USER / INVALID_TOKEN，</text>
-<text x="392.0" y="475.3" font-size="9.2" fill="#8a6d00" text-anchor="start">不查订单、不写库、不占正向编号。</text>
+<text x="392.0" y="413.2" font-size="9.0" fill="#8a6d00" text-anchor="start">[守卫] 以下三条同时成立，才继续 1.1.2：</text>
+<text x="392.0" y="427.2" font-size="9.0" fill="#8a6d00" text-anchor="start">① buyerId 由可信会话确定、与登录身份匹配</text>
+<text x="392.0" y="441.2" font-size="9.0" fill="#8a6d00" text-anchor="start">② users.findById(buyerId) ≠ null（账号存在）</text>
+<text x="392.0" y="455.2" font-size="9.0" fill="#8a6d00" text-anchor="start">③ requestToken 为合法 36 位 UUID</text>
+<text x="392.0" y="469.2" font-size="9.0" fill="#8a6d00" text-anchor="start">否则 svc 直接返回 INVALID_USER / INVALID_TOKEN，</text>
+<text x="392.0" y="483.2" font-size="9.0" fill="#8a6d00" text-anchor="start">不查订单、不写库、不占正向编号。</text>
 <line x1="655.0" y1="502.0" x2="1367.3" y2="502.0" stroke="#333333" stroke-width="1.2"/>
 <polygon points="1375.0,502.0 1366.6,505.2 1366.6,498.8" fill="#333333" stroke="#333333" stroke-width="0.6"/>
 <rect x="655.0" y="481.0" width="388.5" height="15.0" rx="0" fill="#ffffff"/>
@@ -69,7 +70,7 @@
 <polyline points="662.3,531.3 655.0,528.0" fill="none" stroke="#8c8c8c" stroke-width="1.0" stroke-linecap="round"/>
 <rect x="955.2" y="510.0" width="119.5" height="14.0" rx="0" fill="#ffffff"/>
 <text x="958.2" y="520.7" font-size="10.5" fill="#5a5a5a" text-anchor="start">«return» existing | null</text>
-<rect x="340.0" y="558.0" width="1140.0" height="956.0" rx="0" fill="none" stroke="#9a9a9a" stroke-width="1.1" stroke-dasharray="6 4"/>
+<rect x="340.0" y="558.0" width="1140.0" height="1010.0" rx="0" fill="none" stroke="#9a9a9a" stroke-width="1.1" stroke-dasharray="6 4"/>
 <text x="349.0" y="574.9" font-size="11.0" fill="#555555" text-anchor="start" font-weight="500">alt</text>
 <text x="372.5" y="574.9" font-size="11.0" fill="#555555" text-anchor="start">幂等预查结果（1.1.2 返回的 existing）</text>
 <line x1="340.0" y1="596.0" x2="1480.0" y2="596.0" stroke="#9a9a9a" stroke-width="0.9" stroke-dasharray="5 4"/>
@@ -110,7 +111,7 @@
 <rect x="871.2" y="860.0" width="287.5" height="14.0" rx="0" fill="#ffffff"/>
 <text x="874.2" y="870.7" font-size="10.5" fill="#5a5a5a" text-anchor="start">«return» existing | null（当前读，可读取最新已提交数据）</text>
 <rect x="1375.0" y="844.0" width="10.0" height="40.0" rx="0" fill="#ffffff" stroke="#333333" stroke-width="1.0"/>
-<rect x="358.0" y="908.0" width="1104.0" height="592.0" rx="0" fill="none" stroke="#9a9a9a" stroke-width="1.1" stroke-dasharray="6 4"/>
+<rect x="358.0" y="908.0" width="1104.0" height="646.0" rx="0" fill="none" stroke="#9a9a9a" stroke-width="1.1" stroke-dasharray="6 4"/>
 <text x="367.0" y="924.9" font-size="11.0" fill="#555555" text-anchor="start" font-weight="500">alt</text>
 <text x="390.5" y="924.9" font-size="11.0" fill="#555555" text-anchor="start">锁后复查结果（守卫条件）</text>
 <line x1="358.0" y1="946.0" x2="1462.0" y2="946.0" stroke="#9a9a9a" stroke-width="0.9" stroke-dasharray="5 4"/>
@@ -140,7 +141,7 @@
 <rect x="963.5" y="1156.0" width="103.0" height="14.0" rx="0" fill="#ffffff"/>
 <text x="966.5" y="1166.7" font-size="10.5" fill="#5a5a5a" text-anchor="start">«return» count : Int</text>
 <rect x="1375.0" y="1140.0" width="10.0" height="40.0" rx="0" fill="#ffffff" stroke="#333333" stroke-width="1.0"/>
-<rect x="376.0" y="1204.0" width="1068.0" height="278.0" rx="0" fill="none" stroke="#9a9a9a" stroke-width="1.1" stroke-dasharray="6 4"/>
+<rect x="376.0" y="1204.0" width="1068.0" height="336.0" rx="0" fill="none" stroke="#9a9a9a" stroke-width="1.1" stroke-dasharray="6 4"/>
 <text x="385.0" y="1220.9" font-size="11.0" fill="#555555" text-anchor="start" font-weight="500">alt</text>
 <text x="408.5" y="1220.9" font-size="11.0" fill="#555555" text-anchor="start">[count = 0]　同书无其他有效订单 → 创建订单并维护书籍状态</text>
 <line x1="655.0" y1="1244.0" x2="1367.3" y2="1244.0" stroke="#333333" stroke-width="1.2"/>
@@ -165,23 +166,23 @@
 <rect x="858.2" y="1314.0" width="73.5" height="14.0" rx="0" fill="#ffffff"/>
 <text x="861.2" y="1324.7" font-size="10.5" fill="#5a5a5a" text-anchor="start">«return» void</text>
 <rect x="1135.0" y="1298.0" width="10.0" height="40.0" rx="0" fill="#ffffff" stroke="#333333" stroke-width="1.0"/>
-<rect x="690.0" y="1352.0" width="690.0" height="50.0" rx="4" fill="#fff2cc" stroke="#d6b656" stroke-width="1.0"/>
-<text x="704.0" y="1371.7" font-size="10.5" fill="#7a5b00" text-anchor="start">«commit» 1.1.6 与 1.1.7 同一事务提交；任一步失败整体回滚，</text>
-<text x="704.0" y="1389.7" font-size="10.5" fill="#7a5b00" text-anchor="start">唯一键冲突回滚后按 06 §5 分类，不得留下半完成数据。</text>
-<line x1="376.0" y1="1420.0" x2="1444.0" y2="1420.0" stroke="#9a9a9a" stroke-width="0.9" stroke-dasharray="5 4"/>
-<text x="385.0" y="1436.9" font-size="11.0" fill="#555555" text-anchor="start">[count &gt; 0]　同书已存在其他有效订单 → 回滚，拒绝</text>
-<line x1="645.0" y1="1462.0" x2="391.8" y2="1462.0" stroke="#8c8c8c" stroke-width="1.0" stroke-dasharray="5 4"/>
-<polyline points="392.3,1458.7 385.0,1462.0" fill="none" stroke="#8c8c8c" stroke-width="1.0" stroke-linecap="round"/>
-<polyline points="392.3,1465.3 385.0,1462.0" fill="none" stroke="#8c8c8c" stroke-width="1.0" stroke-linecap="round"/>
-<rect x="385.0" y="1444.0" width="171.0" height="14.0" rx="0" fill="#ffffff"/>
-<text x="388.0" y="1454.5" font-size="10.0" fill="#5a5a5a" text-anchor="start">«return» 拒绝 ALREADY_RESERVED</text>
-<line x1="645.0" y1="1548.0" x2="391.8" y2="1548.0" stroke="#8c8c8c" stroke-width="1.0" stroke-dasharray="5 4"/>
-<polyline points="392.3,1544.7 385.0,1548.0" fill="none" stroke="#8c8c8c" stroke-width="1.0" stroke-linecap="round"/>
-<polyline points="392.3,1551.3 385.0,1548.0" fill="none" stroke="#8c8c8c" stroke-width="1.0" stroke-linecap="round"/>
-<rect x="315.7" y="1530.0" width="398.5" height="14.0" rx="0" fill="#ffffff"/>
-<text x="318.7" y="1540.2" font-size="9.0" fill="#5a5a5a" text-anchor="start">«return» [基线 1.2] ReservationResult{orderId, listingId, orderStatus = 有效, replayed = false}</text>
-<line x1="385.0" y1="1594.0" x2="122.7" y2="1594.0" stroke="#333333" stroke-width="1.2"/>
-<polygon points="115.0,1594.0 123.4,1590.8 123.4,1597.2" fill="#333333" stroke="#333333" stroke-width="0.6"/>
-<text x="143.8" y="1584.5" font-size="10.0" fill="#5a5a5a" text-anchor="start">«return» [基线 2] 显示预留结果（成功 / 失败）</text>
-<text x="1440.0" y="1629.5" font-size="10.0" fill="#9a9a9a" text-anchor="end">B 廖浩廷 · 2026-11-24 · 设计推演，未实现、未实测</text>
+<rect x="690.0" y="1346.0" width="690.0" height="50.0" rx="4" fill="#fff2cc" stroke="#d6b656" stroke-width="1.0"/>
+<text x="704.0" y="1365.7" font-size="10.5" fill="#7a5b00" text-anchor="start">«commit» 1.1.6 与 1.1.7 同一事务提交；任一步失败整体回滚，</text>
+<text x="704.0" y="1383.7" font-size="10.5" fill="#7a5b00" text-anchor="start">唯一键冲突回滚后按 06 §5.1 分类，不得留下半完成数据。</text>
+<line x1="376.0" y1="1472.0" x2="1444.0" y2="1472.0" stroke="#9a9a9a" stroke-width="0.9" stroke-dasharray="5 4"/>
+<text x="385.0" y="1488.9" font-size="11.0" fill="#555555" text-anchor="start">[count &gt; 0]　同书已存在其他有效订单 → 回滚，拒绝</text>
+<line x1="645.0" y1="1512.0" x2="391.8" y2="1512.0" stroke="#8c8c8c" stroke-width="1.0" stroke-dasharray="5 4"/>
+<polyline points="392.3,1508.7 385.0,1512.0" fill="none" stroke="#8c8c8c" stroke-width="1.0" stroke-linecap="round"/>
+<polyline points="392.3,1515.3 385.0,1512.0" fill="none" stroke="#8c8c8c" stroke-width="1.0" stroke-linecap="round"/>
+<rect x="385.0" y="1494.0" width="171.0" height="14.0" rx="0" fill="#ffffff"/>
+<text x="388.0" y="1504.5" font-size="10.0" fill="#5a5a5a" text-anchor="start">«return» 拒绝 ALREADY_RESERVED</text>
+<line x1="645.0" y1="1436.0" x2="391.8" y2="1436.0" stroke="#8c8c8c" stroke-width="1.0" stroke-dasharray="5 4"/>
+<polyline points="392.3,1432.7 385.0,1436.0" fill="none" stroke="#8c8c8c" stroke-width="1.0" stroke-linecap="round"/>
+<polyline points="392.3,1439.3 385.0,1436.0" fill="none" stroke="#8c8c8c" stroke-width="1.0" stroke-linecap="round"/>
+<rect x="385.0" y="1418.0" width="436.5" height="14.0" rx="0" fill="#ffffff"/>
+<text x="388.0" y="1428.2" font-size="9.0" fill="#5a5a5a" text-anchor="start">«return» [基线 1.2·仅本分支] ReservationResult{orderId, listingId, orderStatus = 有效, replayed = false}</text>
+<line x1="385.0" y1="1612.0" x2="122.7" y2="1612.0" stroke="#333333" stroke-width="1.2"/>
+<polygon points="115.0,1612.0 123.4,1608.8 123.4,1615.2" fill="#333333" stroke="#333333" stroke-width="0.6"/>
+<text x="143.8" y="1602.5" font-size="10.0" fill="#5a5a5a" text-anchor="start">«return» [基线 2] 显示预留结果（成功 / 失败）</text>
+<text x="1440.0" y="1669.5" font-size="10.0" fill="#9a9a9a" text-anchor="end">B 廖浩廷 · 2026-11-24 · 设计推演，未实现、未实测</text>
 </svg>
